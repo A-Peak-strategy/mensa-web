@@ -22,10 +22,38 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Mensa — The Art of Fine Dining",
+  metadataBase: new URL("https://mensa.lk"),
+  title: {
+    default: "Mensa — The Art of Fine Dining",
+    template: "%s | Mensa",
+  },
   description:
     "Crafted traditions, seasonally refined. Premium bakes, custom cakes, and handcrafted treats.",
-  keywords: "Mensa, bakery, cakes, pastries, catering, Sri Lanka",
+  keywords: ["Mensa", "bakery", "cakes", "pastries", "catering", "Sri Lanka", "fine dining", "custom cakes"],
+  openGraph: {
+    title: "Mensa — The Art of Fine Dining",
+    description: "Crafted traditions, seasonally refined. Premium bakes, custom cakes, and handcrafted treats.",
+    url: "https://mensa.lk",
+    siteName: "Mensa",
+    locale: "en_LK",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mensa — The Art of Fine Dining",
+    description: "Crafted traditions, seasonally refined. Premium bakes, custom cakes, and handcrafted treats.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({
